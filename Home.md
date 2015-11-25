@@ -1,7 +1,5 @@
 # Welcome to the toronto wiki!
 
-------------------
-
 ## November Event
 
 #### Internal Notes
