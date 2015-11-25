@@ -1,4 +1,6 @@
-# Welcome to the toronto wiki!
+# Welcome to the Toronto wiki!
+
+This wiki helps outline how we organize and run our events.
 
 ## November Event
 
