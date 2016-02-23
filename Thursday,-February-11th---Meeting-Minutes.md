@@ -85,6 +85,6 @@ I’ve formalized what was talked about below in point form. If you notice that 
 - Photo gallery will be updated
 
 ## Our 1st Anniversary:
-- We agreed to run our May 1
+- We agreed to run our May event (ie. *International NodeSchool Day*) at Shopify
 - Put together a video of interviews with mentors and some attendees
 
