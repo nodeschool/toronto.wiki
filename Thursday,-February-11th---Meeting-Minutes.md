@@ -56,6 +56,8 @@ I’ve formalized what was talked about below in point form. If you notice that 
 ## Content:
 - Jordyn will speak on “How to Google” (it’s a great talk and very relevant for beginners/intermediates)
 - Rich will speak about “Practical Node”, “Node in Practice” or “Node for Weirdos”
+
+## Recommendations:
 - We should help set goals for attendees to work towards
 - We should try to gamify the learning or work done at our events a bit more
 - We should try creating our own workshoppers for our Chapter
