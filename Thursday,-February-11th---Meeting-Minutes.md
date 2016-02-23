@@ -45,6 +45,24 @@ I’ve formalized what was talked about below in point form. If you notice that 
 - Must read and uphold the code of conduct
 - Must know some Node.js…
 
+## Content:
+- Jordyn will speak on “How to Google” (it’s a great talk and very relevant for beginners/intermediates)
+- Rich will speak about “Practical Node”, “Node in Practice” or “Node for Weirdos”
+
+## Swag:
+- 20 mentor teeshirts will be ordered with $200 worth of the cost being covered by Shopify
+- An “attendee” teeshirt design will be made available for purchase through tee-spring (i.e. a red on white variation)
+- the svg logo will be made more readily available for usage within the community
+
+## Website:
+- A “projects” section will be added to showcase attendees work
+- Information about the guided workshops will be made available
+- Photo gallery will be updated
+
+## Our 1st Anniversary:
+- We agreed to run our May event (ie. *International NodeSchool Day*) at Shopify
+- Put together a video of interviews with mentors and some attendees
+
 ## Growth Ideas:
 - Split up and/or add new events
 	- Office hours
@@ -53,11 +71,7 @@ I’ve formalized what was talked about below in point form. If you notice that 
 	- Hackathon
 - Open registration to unlimited ticket sales
 
-## Content:
-- Jordyn will speak on “How to Google” (it’s a great talk and very relevant for beginners/intermediates)
-- Rich will speak about “Practical Node”, “Node in Practice” or “Node for Weirdos”
-
-## Recommendations:
+## Other Recommendations:
 - We should help set goals for attendees to work towards
 - We should try to gamify the learning or work done at our events a bit more
 - We should try creating our own workshoppers for our Chapter
@@ -75,18 +89,3 @@ I’ve formalized what was talked about below in point form. If you notice that 
 - We should try adding some level of “cheesiness” to the event
 	- Play up the “School” aspect
 	- Potentially assign “homework” or “in-class group work” 
-
-## Swag:
-- 20 mentor teeshirts will be ordered with $200 worth of the cost being covered by Shopify
-- An “attendee” teeshirt design will be made available for purchase through tee-spring (i.e. a red on white variation)
-- the svg logo will be made more readily available for usage within the community
-
-## Website:
-- A “projects” section will be added to showcase attendees work
-- Information about the guided workshops will be made available
-- Photo gallery will be updated
-
-## Our 1st Anniversary:
-- We agreed to run our May event (ie. *International NodeSchool Day*) at Shopify
-- Put together a video of interviews with mentors and some attendees
-
