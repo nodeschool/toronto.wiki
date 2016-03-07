@@ -22,7 +22,7 @@ Suggested arrival: 10:00 - 11:00am.
   - Bring up the checkin list on the front-desk iPad via one of 2 ways:
     - Using the web checkin (copy the link it provides, though tricky to do...)
     - Using the Ti.to app. Bring up the link on your phone, which displays a QR code. Get the keys from Carly or Nick to the iPad stand to use the rear-facing camera to scan the QR code
-    - Re-enter guided access mode
+  - Re-enter guided access mode
 - [ ] Put up whiteboards with arrows to guide people to the main area, along with a note at the first one to check in on the iPad and follow the signs
 - [ ] [Optional] Move tables if necessary
 - [ ] Put up a whiteboard in the lounge with Wifi credentials
