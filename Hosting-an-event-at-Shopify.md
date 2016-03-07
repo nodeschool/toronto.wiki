@@ -11,6 +11,7 @@
 - [ ] Request the key for the microphone cabinet
 
 ## Day of
+Suggested arrival: 10:00 - 11:00am. 
 - [ ] Clean up the kitchen and lounge area from anything left over from Friday night
 - [ ] Put up [signage](http://cl.ly/2Z0u2h2Y2K2x/Sign.pdf) on the front door 
 - [ ] [After 12pm] Confirm elevator works without a key
@@ -23,9 +24,21 @@
     - Using the Ti.to app. Bring up the link on your phone, which displays a QR code. Get the keys from Carly or Nick to the iPad stand to use the rear-facing camera to scan the QR code
     - Re-enter guided access mode
 - [ ] Put up whiteboards with arrows to guide people to the main area, along with a note at the first one to check in on the iPad and follow the signs
+- [ ] [Optional] Move tables if necessary
 - [ ] Put up a whiteboard in the lounge with Wifi credentials
 - [ ] Block off private areas. Specifically, the Northeast work area in the two main entrances, the end of the hall at the first set of bathrooms, the Southwest work area near the kitchen washrooms, as well as by the entrance to the gallery, and the area to the left of the front desk at the entrance. 
-- [ ] Locate and set up power bars and extension cords at each table
+- [ ] Locate and set up power bars and extension cords at each table (they're usually mostly behind the elevator, sometimes a few scattered around)
 - [ ] Set up AV equipment and (if necessary), get the mics from the locked cabinet for presentations
 - [ ] Collect receipts for coffee and donuts to expense through Nexonia and take a photo immediately. Don't do be like Rich and wash your jeans with the receipt in the pocket. 
 - [ ] Chillllll, Winston.
+
+## Cleaning up
+- [ ] [At 4:30] debrief security guard, send them on their way
+- [ ] Put away all stanchions and things being used to block areas off
+- [ ] Put away all whiteboards and signage to the area
+- [ ] Clean up junk from the tables
+- [ ] Reassemble all power bars and cords into a bin and put them back away
+- [ ] [Optional] Move tables back into original positions
+- [ ] Remove the NodeSchool sign from the front door
+- [ ] [Optional] Host the NodeSchool mentors for a drink after! 
+- [ ] Turn off all lights and set the alarm (if there's nobody else there)
