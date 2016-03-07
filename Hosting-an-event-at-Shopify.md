@@ -2,7 +2,7 @@
 - [ ] Complete the Toronto event booking form to reserve the space, confirm receipt from Shavonne, ensure it's added to the events calendar
 - [ ] Request the elevator and front door be unlocked from 12pm to 5pm from Nick Hape
 - [ ] Request a security guard from 12:30pm to 4:30pm from Nick Hape
-- [ ] (if necessary) Request a pause in construction from Nick Hape
+- [ ] [if necessary] Request a pause in construction from Nick Hape
 
 ## > 1 week in Advance
 - [ ] Confirm G4S (security) has responded and confirmed the booking
@@ -14,7 +14,7 @@
 - [ ] Clean up the kitchen and lounge area from anything left over from Friday night
 - [ ] Put up [signage](http://cl.ly/2Z0u2h2Y2K2x/Sign.pdf) on the front door 
 - [ ] [After 12pm] Confirm elevator works without a key
-- [ ] (At 12:30pm) brief the security guard. The main goal is to just be at the entrance/exit, make sure no one leaves with a handful of computers :grimacing:; We also probably want to ask them to request people sign in before continuing and ask a mentor directly if unsure about a person
+- [ ] [At 12:30pm] brief the security guard. The main goal is to just be at the entrance/exit, make sure no one leaves with a handful of computers :grimacing:; We also probably want to ask them to request people sign in before continuing and ask a mentor directly if unsure about a person
 - [ ] From Ti.to, select the event (i.e. `NodeSchool Toronto February 2016`)
   - Create a new check-in list from ![](http://cl.ly/3L0L1T2q153U/Image%202016-03-07%20at%2012.28.13%20PM.png)
   - Ask Rich, Carly or Nick for the password to exit Guided Access mode (triple click home)
