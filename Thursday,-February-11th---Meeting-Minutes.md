@@ -27,7 +27,7 @@ I’ve formalized what was talked about below in point form. If you notice that 
 	- Must not provide alcohol
 
 ## Sponsorship:
-- Since are running costs are extremely low, a “sponsorship” is something of an enigma
+- Since our running costs are extremely low, a “sponsorship” is something of an enigma
 - Shopify has been considered a “sponsor” because of their *ongoing* support through the use of their space and covering more then basic costs (ie. teeshirts etc.)
 - Shopify has also not asked for anything in return for this *ongoing* support
 - Venues do not get their logo on the website
