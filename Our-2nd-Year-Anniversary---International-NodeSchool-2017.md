@@ -16,7 +16,7 @@ This is a special event. It is our 2nd year anniversary as well as International
 - TELUS digital is willing to contribute here (stickers/swag/money etc.)
 - I’m down to beg/borrow/steal from any other brands/organizations willing to give us anything
 
-# Ideas:
+# Ideas
 - We should get some special stickers made for international nodeschool day and also create a “speaker” sticker for anyone in the future that does a demo or talk
 - We should get a cake or some other kind of treat
 - Dollarstore balloons? 
